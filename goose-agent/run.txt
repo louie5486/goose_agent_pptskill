@@ -1,0 +1,5 @@
+docker run -it --rm \
+  -v "$(pwd)/../data:/app" \
+  -v "$(pwd)/config.yaml:/root/.config/goose/config.yaml" \
+  -e GOOGLE_API_KEY=xxxx \
+  goose-agent
