@@ -1,0 +1,21 @@
+在 Goose 中，要查看可用的技能，您可以直接列出 `skills/` 目錄的內容。每個子目錄通常代表一個技能。
+
+根據您的當前設定，您的 `ppt-manager` 技能已經成功放置在 `skills/` 目錄中。
+
+您可以使用 `tree skills/` 命令來查看您的技能列表及其內部結構：
+
+```
+ppt-manager/
+  src/
+    create_ppt.py
+    example_slides.json
+    hadoop_intro_content.json
+    ppt_utils.py
+    product_marketing_strategy.json
+    requirements.txt
+  skill.yaml
+```
+
+因此，`ppt-manager` 就是您目前可用的技能之一。
+
+要「使用」這個技能，您需要先 `load_skill(name: "ppt-manager")` 將其載入到您的代理上下文中，然後根據 `skill.yaml` 中定義的指示來執行它，例如使用 `shell` 工具來呼叫其中的 Python 腳本。
