@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SlidesData",
+  "description": "用於存放投影片標題與內容清單的格式",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "投影片的標題"
+      },
+      "text": {
+        "type": "array",
+        "description": "投影片的內文清單，包含詳細說明、子項目或情境描述",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": ["title", "text"],
+    "additionalProperties": false
+  }
+}
